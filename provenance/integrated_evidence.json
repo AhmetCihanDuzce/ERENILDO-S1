@@ -1,0 +1,61 @@
+{
+  "release": "v18",
+  "baseline": "v16",
+  "scope": "Additive integration; original experiments and recorded results are preserved.",
+  "evidence": [
+    {
+      "id": "reproducibility",
+      "scope": "Fixed-budget, formulation and controller analyses; Figure 1; source mapping",
+      "original_filename": "Axioms_4723891_Reproducibility_Evidence.zip",
+      "archive_sha256": "358edf4d0fa1279ab536f7e5fc3043f30fa38df7cf0117efdefdd62e2829e29b",
+      "archive_member_count": 20,
+      "s2_archive_path": "additional_evidence/archives/Axioms_4723891_Reproducibility_Evidence.zip",
+      "s1_code_path": "evidence_code/reproducibility",
+      "code_files": {
+        "reproduce_tables.py": "c44a2609698b79c40349b85151187f070cb4cc2b8fa665c540919c131a138137",
+        "scripts/derive_controller.py": "1a1825cc915efe6ab817a69d391a1306e49d5d06d80cacccbf3903bf37e826f6",
+        "scripts/derive_cutoff.py": "813d44de0fe664ca5867705d94d0b58d7374727dca2f4d0ab458b5f93553ba2d",
+        "scripts/derive_panels.py": "c571d619425dd566b80af6bcd3e5a6c0e5451227fe38a9cde46347ecd204b8ce"
+      }
+    },
+    {
+      "id": "highs_unit_gap",
+      "scope": "Exact unit-gap plan, verifier and records supporting Appendix Table D5",
+      "original_filename": "Axioms_HiGHS_Unit_Gap_Stress.zip",
+      "archive_sha256": "96942d318a487af4fdad7df33aa6736ad8a935588d632bbdbfc6be3f0552146f",
+      "archive_member_count": 13,
+      "s2_archive_path": "additional_evidence/archives/Axioms_HiGHS_Unit_Gap_Stress.zip",
+      "s1_code_path": "evidence_code/highs_unit_gap",
+      "code_files": {
+        "archive.py": "db020b26810dc072ea74e2f59365bbefaa21b8fdf6b5234627f74b4009a61c5a",
+        "replay.py": "46ad825b8cfedcf54b86cdc4ec618ee3a012ff887efef3fe3c52669b6c434a40",
+        "source/backend.py": "abb1332c2db8cff1bbdca0baf33d0e1d7f988d394ebf6864c8c74e55b0ebe639",
+        "source/models.py": "5b7d9fbe9a8885f3a4bed39d0a5ed0b2ecd268d5adb09c4dd120e01006b7301f",
+        "stress.py": "b59fb05cada709bbd3388c0f8e42c2248b27b14592507b7643f070f1e3f11ae3"
+      }
+    },
+    {
+      "id": "kp40_kp50",
+      "scope": "KP40/KP50 first-stage timing, historical trace reconstruction and controlled measurements",
+      "original_filename": "Axioms_4723891_KP40_KP50_First_Stage_Evidence.zip",
+      "archive_sha256": "5106b98177252f16672ab77638befaed445c8ab9b1d81fc7e62c47f0aa29ea40",
+      "archive_member_count": 190,
+      "s2_archive_path": "additional_evidence/archives/Axioms_4723891_KP40_KP50_First_Stage_Evidence.zip",
+      "s1_code_path": "evidence_code/kp40_kp50",
+      "code_files": {
+        "analyze_first_stage.py": "a3c67ef9ee09303ab3d00e570ca9ef85bb546252c0db899efaa795f32768a661",
+        "compare_other_problems.py": "593614e49c67681fcb037e1041013ad4be5e67505f9a2580b91569886123e98a",
+        "measure_first_stage.py": "f215e1e7cf9e3e24d42dab94133c974a91b56fe9c3cb9c0f655a9e0d90d91da5",
+        "prior/analyze_diagnostic.py": "da2a95e6c25aba86e72be868689a818aa5bca785b1a78aed63a0510410d3004d",
+        "prior/profile_kp40.py": "45adff856a85313a6760bf09890f8eca2a7ff454b1b22c9abf4a7820cbafcf31",
+        "prior/repeat_kp40.py": "50de7d948ee002b876966f66d0b2e4e5ebbada59cb7ce4ee3f95d92fb3ce2814",
+        "prior/src/generalized_pea_blocklex.py": "20e68ca3faf7248faa54d5836551ec37f8da3b3f850cf5bf974fb993dd4061bf",
+        "prior/src/pea_highs.py": "7c9968897828b3cdf75a03dbc5f69e916f1766b618996859d42b708d52a34f40",
+        "prior/src/pea_model.py": "d2e00f40aa68672bef3fdcfdbf579ef0e795bb2fa21f0afc5d69876f5f647163",
+        "prior/src/run_checkpoint.py": "f56dc431755b2b499771d4b82810a930f22669981b288683ca3d922da4490e50",
+        "prior/src/run_checkpoint_portable.py": "328c5825125cfdc734cd5b6a4215f3453fdcead19fbda626c4efbb8b68a3b3ff",
+        "prior/src/sota_python_common.py": "aa0d1ed902868dac67bb9cbfec49212631e057815845db971eb3d96c6fc323a7"
+      }
+    }
+  ]
+}
