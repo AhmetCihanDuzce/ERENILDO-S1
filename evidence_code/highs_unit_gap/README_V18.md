@@ -1,0 +1,12 @@
+# highs_unit_gap: integrated v18 code
+
+These are byte-identical copies of all Python files in `Axioms_HiGHS_Unit_Gap_Stress.zip`.
+The complete original archive, including data, expected outputs, configuration and its own manifest,
+is in S2 at `additional_evidence/archives/Axioms_HiGHS_Unit_Gap_Stress.zip`. No original file has been omitted.
+
+Run `python reproduce_all.py evidence --results ../Supplementary_S2 --out ../../evidence_output`
+from the S1 root. The entry point verifies all hashes, stages complete working copies outside S1/S2,
+and places these S1 code files into the working copies before executing them.
+The original README describes commands for a fully extracted standalone archive, not this code-only directory.
+
+Scope: Exact unit-gap plan, verifier and records supporting Appendix Table D5.

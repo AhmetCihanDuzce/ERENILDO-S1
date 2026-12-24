@@ -1,0 +1,11 @@
+manuscript_output,inputs,code_or_derivation,scope
+Tables 1-3,"Literature, model and benchmark/protocol descriptions",S1/S2 original manifests and metadata,Descriptive/mathematical material; not an automatically generated numerical table
+Tables 4-6 and Figure 2,"S2 primary records, paired analysis inputs",S1 reproduce.py analyze; plot_solver_elapsed.py,Primary analysis; Figure 2 recreated from paired measurements
+Figure 1,S2 primary method pairs in historical source distributions,S1 evidence_code/reproducibility/scripts/derive_cutoff.py,Complete entry point: reproduce_all.py evidence
+"Tables 7-11, E1, E2 and E4","S2 terminals, references, journals and original formulation archive",S1 reproduce.py verify and evidence_code/reproducibility/reproduce_tables.py,Recorded terminals and reproduced cutoff/formulation outputs
+Tables C1-C4 and D1-D4,"S2 archived panels, original case 047 and exact-bound records",S1 evidence_code/reproducibility/scripts/derive_panels.py and derive_controller.py,Complete entry point: reproduce_all.py evidence
+Table D5,S2 additional_evidence/archives/Axioms_HiGHS_Unit_Gap_Stress.zip,S1 evidence_code/highs_unit_gap/archive.py,"288 configurations, 864 terminal records, 1008 recorded solver calls"
+Table E3,provenance/table_reproduction_map.csv and evidence source_archives.json,Source/derivation map,This map extends the manuscript source map to include all integrated supplements
+Figure 3,S2 TSP3-12-1 checkpoint journals,S1 plot_tsp12_progress.py,Checkpoint CSV and PNG/PDF figure
+"Supplementary timing, Note 7",S2 revision_timing/archives and hard_repeat_archives,S1 revision_timing.py,"85 instances, 3594 primary repeated runs, 1797 paired comparisons; hard repeats kept separate"
+KP40/KP50 timing diagnostics,S2 additional_evidence/archives/Axioms_4723891_KP40_KP50_First_Stage_Evidence.zip,S1 evidence_code/kp40_kp50/analyze_first_stage.py; compare_other_problems.py; prior/analyze_diagnostic.py,1512 controlled first-stage calls and historical trace/profile/replay evidence; cause remains unresolved

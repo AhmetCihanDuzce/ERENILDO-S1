@@ -1,0 +1,16 @@
+manuscript_output,inputs,code_or_derivation,scope
+"Tables 1, 2 and 4","Literature, model and benchmark/protocol descriptions",S1/S2 metadata; legacy_solver_source_audit.txt in S2,Descriptive and mathematical material
+Table 5,S2 primary records and repeated terminal counters,S1 reproduce.py analyze; analyze_primary_repeated_timing.py,Structural call savings; configurations agree
+Tables 6–7 and Figures 2–3,S2 revision_timing/archives; timing_pairs.csv; timing_cells.csv; timing_speedups.csv,S1 analyze_primary_repeated_timing.py; plot_primary_repeated_timing.py,"3,594 completed runs; 1,797 pairs; 255 instance-worker cells; observed ranges"
+Former Tables 5–6 and Figures 1–2,S2 revision_timing/archival_timing_summaries,Archived original single-run figures and tables; historical v18 reproduction commands,Archival configuration A; not pooled with primary repeated timing
+"Manuscript Tables 3, 8–11, A5 and Table S2/10","S2 archived terminals, references and journals",S1 reproduce.py verify; evidence_code/reproducibility/scripts/derive_cutoff.py; S2 cutoff_balance_audit.csv,Observed set progress at deadlines and completed run outcomes; 51 verified matched common-budget pairs
+Table S2/9,"Original TSP (4, 6, 1) primary and formulation records",S1 evidence_code/reproducibility/scripts/derive_cutoff.py,Descriptive DFJ/MTZ comparison
+"Manuscript Tables A1–A4 and Tables S2/4, S2/7–S2/8","S2 archived panels, original TSP (4, 6, 1) and exact-bound experiment",S1 evidence_code/reproducibility/scripts/derive_panels.py; derive_controller.py,"Ablation, microanalysis, numerical audit and controller replay"
+Table S2/5,Exact integer and binary64 one-unit priority example,Arithmetic evaluation of two scalar scores,Illustrative numerical example
+Table S2/6,S2 additional_evidence/archives/Axioms_HiGHS_Unit_Gap_Stress.zip,S1 evidence_code/highs_unit_gap/archive.py,"288 configurations, 864 terminal records, 1008 recorded solver calls"
+Figure 1,"S2 TSP (3, 12, 1) checkpoint journals",S1 plot_tsp12_progress.py,Four unfinished searches; checkpoint figure and CSV
+Table S2/11,This reproduction-source map; evidence source archives,"Note S2/8, Section 8.6",Current manuscript-to-source map
+Section 6.5 of Note S2/6 and Lemma 1,S1 frozen sources and S2 confirmatory source archive,S2 legacy_solver_source_audit.txt; weight_selection_source_audit.txt,Verified requested settings and implemented range-based weight; no new solver calls
+Note S2/7,S2 revision_timing/archives and hard_repeat_archives,S1 revision_timing.py; analyze_primary_repeated_timing.py,Primary repeated timing and separate hard repeats
+Instance labels,"S2 tables/input_registry.csv, tables/primary_runs.csv, archived panel and controller audits",S2 instance_name_crosswalk.csv,102 inputs; seven applicable historical audit IDs
+KP40/KP50 timing diagnostics,S2 additional_evidence/archives/Axioms_4723891_KP40_KP50_First_Stage_Evidence.zip,S1 evidence_code/kp40_kp50/analyze_first_stage.py; compare_other_problems.py; prior/analyze_diagnostic.py,"1,512 controlled first-stage calls; historical timing diagnostics"
